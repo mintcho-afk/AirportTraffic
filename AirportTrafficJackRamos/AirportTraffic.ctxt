@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=AirportTraffic
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=flightsPerMonth
+comment2.target=AirportTraffic(int[])
+comment2.text=\r\n\r\n\ The\ constructor\ initializes\ the\ flights\ per\ month\ array\ with\ the\r\n\r\n\ provided\ data.\ It\ checks\ if\ the\ array\ has\ exactly\ 12\ months\ and\r\n\r\n\ no\ negative\ flights.\r\n\r\n\r\n\r\n\ @param\ flightsPerMonth\ the\ flights\ per\ month\ array\r\n\r\n\ @throws\ IllegalArgumentException\ if\ the\ array\ has\ an\ incorrect\ size\r\n\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ or\ contains\ negative\ flights\r\n\r\n
+comment3.params=
+comment3.target=int\ getTotalFlightsForYear()
+comment3.text=\r\n\r\n\ Returns\ the\ total\ number\ of\ flights\ for\ the\ year.\r\n\r\n\r\n\r\n\ @return\ the\ total\ flights\ for\ the\ year\r\n\r\n
+comment4.params=
+comment4.target=double\ getAverageFlightsPerMonth()
+comment4.text=\r\n\r\n\ Returns\ the\ average\ number\ of\ flights\ per\ month.\r\n\r\n\r\n\r\n\ @return\ the\ average\ flights\ per\ month\r\n\r\n
+comment5.params=
+comment5.target=java.lang.String\ getMonthWithMostFlights()
+comment5.text=\r\n\r\n\ Returns\ the\ name\ of\ the\ month\ with\ the\ most\ flights.\r\n\r\n\r\n\r\n\ @return\ the\ name\ of\ the\ month\ with\ the\ most\ flights\r\n\r\n
+comment6.params=
+comment6.target=java.lang.String\ getMonthWithLeastFlights()
+comment6.text=\r\n\r\n\ Returns\ the\ name\ of\ the\ month\ with\ the\ least\ flights.\r\n\r\n\r\n\r\n\ @return\ the\ name\ of\ the\ month\ with\ the\ least\ flights\r\n\r\n
+numComments=7
